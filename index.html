@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHISTYAKOVA DIANA | Портфолио</title>
+  <meta name="description" content="Портфолио начинающего UX/UI дизайнера, художника и фотографа-любителя Дианы Чистяковой.">
+  <link rel="icon" href="images/ui/favicons/32x32.webp" type="image/png">
+  
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orelega+One&display=swap" rel="stylesheet">
+  
+  <!-- Стили -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- GSAP для анимаций -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#home" class="logo" aria-label="На главную"><img src="images/ui/favicons/32x32.webp" alt="Логотип CD" width="48" height="48"></a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Главная</a></li>
+          <li><a href="#about" class="nav__link">Обо мне</a></li>
+          <li><a href="#works" class="nav__link">Работы</a></li>
+          <li><a href="#order" class="nav__link">Заказ</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section" id="home">
+      <!-- Фоновое изображение гор/природы -->
+<div class="container hero__container">
+        <p class="hero__subtitle">— ТВОРЧЕСТВО И ДИЗАЙН —</p>
+        <h1 class="hero__title">CHISTYAKOVA<br>DIANA</h1>
+        <p class="hero__text">Начинающий UX/UI дизайнер, художник, фотограф-любитель и просто креативный человек. Рисую на одежде и сумках акрилом на заказ, пишу картины и создаю свои проекты.</p>
+        <a href="#about" class="hero__scroll">Узнать больше ↓</a>
+      </div>
+    </section>
+
+    <div class="forest-sections">
+    <!-- ABOUT SECTION (Нумерованные блоки как в референсе) -->
+    <section class="about section" id="about">
+      <div class="container">
+        
+        <!-- Блок 01 -->
+        <div class="about-row">
+          <div class="about-row__text">
+            <div class="about-num">01</div>
+            <h2 class="about-title">Проектная работа</h2>
+            <p class="about-desc">Создание настольной игры с образовательным компонентом. Разработка механик, визуального стиля и упаковки.</p>
+            <a href="#works" class="read-more">смотреть работы →</a>
+          </div>
+          <div class="about-row__image">
+            <img src="images/content/project-1.webp" alt="Настольная игра Reverie и её комплект">
+            <img src="images/content/project-2.webp" alt="Коллекция иллюстраций для карточек игры">
+          </div>
+        </div>
+
+        <!-- Блок 02 -->
+        <div class="about-row about-row--reverse">
+          <div class="about-row__text">
+            <div class="about-num">02</div>
+            <h2 class="about-title">Роспись одежды и аксессуаров на заказ</h2>
+            <p class="about-desc">По эскизам заказчиков или авторский рисунок.</p>
+            <a href="#works" class="read-more">смотреть работы →</a>
+          </div>
+          <div class="about-row__image">
+            <img src="images/content/orders-1.webp" alt="Роспись одежды">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WORKS SECTION -->
+    <section class="works section" id="works">
+      <div class="container">
+        <h2 class="section-title">Мои работы</h2>
+        
+<div class="tabs" aria-label="Категории работ">
+<button type="button" class="tab-btn" data-target="composition" aria-pressed="true">Композиция</button>
+<button type="button" class="tab-btn" data-target="orders" aria-pressed="false">Роспись</button>
+<button type="button" class="tab-btn" data-target="typography" aria-pressed="false">Типографика</button>
+<button type="button" class="tab-btn" data-target="sketch" aria-pressed="false">Рисунки</button>
+</div>
+<section class="gallery" id="composition" aria-label="Композиция"><h3>Композиция</h3><div class="gallery-stage"><button type="button" class="carousel-btn prev" aria-label="Предыдущая работа">‹</button><div class="gallery-items">
+<figure class="gallery-item"><img src="images/content/composition-1.webp" alt="Композиция — работа 1" loading="lazy"><figcaption>Композиция / 01</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/composition-2.webp"><p class="missing">Место для работы 02</p><figcaption>Композиция / 02</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/composition-3.webp"><p class="missing">Место для работы 03</p><figcaption>Композиция / 03</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/composition-4.webp"><p class="missing">Место для работы 04</p><figcaption>Композиция / 04</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/composition-5.webp"><p class="missing">Место для работы 05</p><figcaption>Композиция / 05</figcaption></figure>
+</div><button type="button" class="carousel-btn next" aria-label="Следующая работа">›</button></div><p class="gallery-count" aria-live="polite"></p><div class="gallery-thumbs"></div></section>
+<section class="gallery" id="orders" aria-label="Роспись"><h3>Роспись</h3><div class="gallery-stage"><button type="button" class="carousel-btn prev" aria-label="Предыдущая работа">‹</button><div class="gallery-items">
+<figure class="gallery-item"><img src="images/content/orders-1.webp" alt="Роспись — работа 1" loading="lazy"><figcaption>Роспись / 01</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/orders-2.webp"><p class="missing">Место для работы 02</p><figcaption>Роспись / 02</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/orders-3.webp"><p class="missing">Место для работы 03</p><figcaption>Роспись / 03</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/orders-4.webp"><p class="missing">Место для работы 04</p><figcaption>Роспись / 04</figcaption></figure>
+</div><button type="button" class="carousel-btn next" aria-label="Следующая работа">›</button></div><p class="gallery-count" aria-live="polite"></p><div class="gallery-thumbs"></div></section>
+<section class="gallery" id="typography" aria-label="Типографика"><h3>Типографика</h3><div class="gallery-stage"><button type="button" class="carousel-btn prev" aria-label="Предыдущая работа">‹</button><div class="gallery-items">
+<figure class="gallery-item"><img src="images/content/typography-1.webp" alt="Типографика — работа 1" loading="lazy"><figcaption>Типографика / 01</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/typography-2.webp"><p class="missing">Место для работы 02</p><figcaption>Типографика / 02</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/typography-3.webp"><p class="missing">Место для работы 03</p><figcaption>Типографика / 03</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/typography-4.webp"><p class="missing">Место для работы 04</p><figcaption>Типографика / 04</figcaption></figure>
+</div><button type="button" class="carousel-btn next" aria-label="Следующая работа">›</button></div><p class="gallery-count" aria-live="polite"></p><div class="gallery-thumbs"></div></section>
+<section class="gallery" id="sketch" aria-label="Рисунки"><h3>Рисунки</h3><div class="gallery-stage"><button type="button" class="carousel-btn prev" aria-label="Предыдущая работа">‹</button><div class="gallery-items">
+<figure class="gallery-item"><img src="images/content/sketch-1.webp" alt="Рисунки — работа 1" loading="lazy"><figcaption>Рисунки / 01</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/sketch-2.webp"><p class="missing">Место для работы 02</p><figcaption>Рисунки / 02</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/sketch-3.webp"><p class="missing">Место для работы 03</p><figcaption>Рисунки / 03</figcaption></figure>
+<figure class="gallery-item" data-src="images/content/sketch-4.webp"><p class="missing">Место для работы 04</p><figcaption>Рисунки / 04</figcaption></figure>
+</div><button type="button" class="carousel-btn next" aria-label="Следующая работа">›</button></div><p class="gallery-count" aria-live="polite"></p><div class="gallery-thumbs"></div></section>
+      </div>
+    </section>
+
+    </div>
+
+    <!-- ORDER SECTION -->
+    <section class="order section" id="order">
+      <div class="container container--form">
+        <h2 class="section-title order__title">Форма заказа</h2>
+        
+        <form class="order-form" id="orderForm">
+          <div class="form-group">
+            <label for="name" class="form-label">Имя</label>
+            <input type="text" id="name" name="name" minlength="2" maxlength="100" autocomplete="name" class="form-input" placeholder="ФИО заказчика" required>
+            <span class="error-msg" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contacts" class="form-label">Контакты</label>
+            <input type="text" id="contacts" name="contacts" minlength="5" maxlength="200" class="form-input" placeholder="Телефон/почта" required>
+            <span class="error-msg" id="contactsError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="workType" class="form-label">Работы</label>
+            <select id="workType" name="workType" class="form-input form-select" required>
+              <option value="" disabled selected>Формат работы</option>
+              <option value="composition">Композиция</option>
+              <option value="painting">Роспись</option>
+              <option value="typography">Типографика</option>
+              <option value="drawings">Рисунки</option>
+            </select>
+            <span class="error-msg" id="workTypeError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Сообщение</label>
+            <textarea id="message" name="message" maxlength="2000" class="form-input form-textarea" placeholder="Комментарии к выполнению" rows="3"></textarea>
+          </div>
+
+          <p class="privacy-note">Контактные данные используются для ответа на заявку.</p>
+          <label class="consent"><input type="checkbox" required name="consent"> Согласен(на) на обработку данных для ответа на заявку.</label>
+          <button type="submit" class="submit-btn">Отправить заявку</button>
+          <p class="form-success" id="formSuccess" role="status" hidden>Спасибо! Ваша заявка отправлена.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__info">
+        <p class="footer__name">CHISTYAKOVA DIANA</p>
+        <p>Начинающий дизайнер и художник</p>
+      </div>
+      <div class="footer__contacts">
+        <h2>Контакты</h2>
+        <p>+7-999-000-00-00</p>
+        <p>diana@mail.com</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- Скрипты -->
+  <script src="js/menu.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/form.js" defer></script>
+</body>
+</html>
