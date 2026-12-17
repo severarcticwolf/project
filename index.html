@@ -5,25 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CHISTYAKOVA DIANA | Портфолио</title>
   <meta name="description" content="Портфолио начинающего UX/UI дизайнера, художника и фотографа-любителя Дианы Чистяковой.">
-  <link rel="icon" href="images/ui/favicons/32x32.webp" type="image/png">
-  
-  <!-- Шрифты -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orelega+One&display=swap" rel="stylesheet">
-  
-  <!-- Стили -->
+  <!-- Favicon -->
+  <link rel="icon"
+      href="images/ui/favicons/favicon.ico"
+      type="image/x-icon">
+
+  <link rel="icon"
+      href="images/ui/favicons/favicon.webp"
+      type="image/webp"
+      sizes="32x32">
+
+  <!-- Локальные стили: сначала сброс, затем оформление -->
+  <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/styles.css">
-  
-  <!-- GSAP для анимаций -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
 </head>
 <body>
 
   <!-- HEADER -->
   <header class="header" id="header">
     <div class="container header__container">
-      <a href="#home" class="logo" aria-label="На главную"><img src="images/ui/favicons/32x32.webp" alt="Логотип CD" width="48" height="48"></a>
+      <a href="#home" class="logo" aria-label="На главную">
+        <img src="images/ui/logo.webp"
+        alt="Логотип Дианы Чистяковой"
+        width="48"
+        height="48">
+      </a>
       <nav class="nav" id="nav">
         <ul class="nav__list">
           <li><a href="#home" class="nav__link">Главная</a></li>
@@ -179,8 +185,8 @@
       </div>
       <div class="footer__contacts">
         <h2>Контакты</h2>
-        <p>+7-999-000-00-00</p>
-        <p>diana@mail.com</p>
+        <a href="tel:+79990000000">Телефон: +7-999-000-00-00</a>
+        <a href="mailto:pochta@mail.com">Email: pochta@mail.com</a>
       </div>
     </div>
     <div class="footer__bottom">
@@ -189,6 +195,7 @@
   </footer>
 
   <!-- Скрипты -->
+  <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/menu.js" defer></script>
   <script src="js/carousel.js" defer></script>
   <script src="js/config.js" defer></script>
