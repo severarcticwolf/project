@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T06:32:21.372Z",
+  "generatedAt": "2026-12-18T06:38:37.169Z",
   "compressImages": false,
   "totals": {
-    "before": 15235037,
-    "after": 15226401,
+    "before": 15282309,
+    "after": 15273673,
     "saved": 8636,
     "percent": 0.06
   },
@@ -122,6 +122,15 @@
       "operation": "copy",
       "before": 310224,
       "after": 310224,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/screenshot.webp",
+      "output": "images/content/screenshot.a539b99539a1.webp",
+      "operation": "copy",
+      "before": 47272,
+      "after": 47272,
       "saved": 0,
       "percent": 0
     },

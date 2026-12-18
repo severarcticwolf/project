@@ -17,6 +17,7 @@
 | images/content/orders-4.webp | images/content/orders-4.4708a948909c.webp | copy | 340720 | 340720 | 0 | 0 |
 | images/content/project-1.webp | images/content/project-1.c365f0598aab.webp | copy | 886218 | 886218 | 0 | 0 |
 | images/content/project-2.webp | images/content/project-2.89db6e60d6c0.webp | copy | 310224 | 310224 | 0 | 0 |
+| images/content/screenshot.webp | images/content/screenshot.a539b99539a1.webp | copy | 47272 | 47272 | 0 | 0 |
 | images/content/sketch-1.webp | images/content/sketch-1.6946af3218ea.webp | copy | 341040 | 341040 | 0 | 0 |
 | images/content/sketch-2.webp | images/content/sketch-2.9364f70097de.webp | copy | 912528 | 912528 | 0 | 0 |
 | images/content/sketch-3.webp | images/content/sketch-3.d4d0500fc1d5.webp | copy | 347854 | 347854 | 0 | 0 |
@@ -44,7 +45,7 @@
 | css/styles.css | css/styles.d1b6f73af303.css | clean-css | 13171 | 9892 | 3279 | 24.9 |
 | index.html | index.html | html-minifier-terser | 13466 | 12333 | 1133 | 8.41 |
 
-Итого: 15235037 → 15226401 байт (0.06%).
+Итого: 15282309 → 15273673 байт (0.06%).
 
 ## Отсутствующие исходные изображения/ссылки
 Нет.
