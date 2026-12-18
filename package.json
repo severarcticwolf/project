@@ -1,0 +1,23 @@
+{
+  "name": "diana-portfolio-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:images": "node tools/build.mjs --compress-images",
+    "watch": "node tools/build.mjs --watch",
+    "preview": "node tools/preview.mjs"
+  },
+  "devDependencies": {
+    "chokidar": "4.0.3",
+    "clean-css": "5.3.3",
+    "html-minifier-terser": "7.2.0",
+    "parse5": "7.3.0",
+    "terser": "5.44.1"
+  },
+  "optionalDependencies": {
+    "sharp": "0.34.5"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "generatedAt": "2026-12-18T06:32:21.372Z",
+  "compressImages": false,
+  "totals": {
+    "before": 15235037,
+    "after": 15226401,
+    "saved": 8636,
+    "percent": 0.06
+  },
+  "files": [
+    {
+      "file": "images/content/composition-1.webp",
+      "output": "images/content/composition-1.ab93dc16cf38.webp",
+      "operation": "copy",
+      "before": 1378190,
+      "after": 1378190,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/composition-2.webp",
+      "output": "images/content/composition-2.41433cb1ea0f.webp",
+      "operation": "copy",
+      "before": 1727058,
+      "after": 1727058,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/composition-3.webp",
+      "output": "images/content/composition-3.60fde471b21f.webp",
+      "operation": "copy",
+      "before": 731538,
+      "after": 731538,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/composition-4.webp",
+      "output": "images/content/composition-4.816f4595060d.webp",
+      "operation": "copy",
+      "before": 1069578,
+      "after": 1069578,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/composition-5.webp",
+      "output": "images/content/composition-5.5050b4a63c80.webp",
+      "operation": "copy",
+      "before": 1246530,
+      "after": 1246530,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/forest-bg.webp",
+      "output": "images/content/forest-bg.354bfa40fd94.webp",
+      "operation": "copy",
+      "before": 555914,
+      "after": 555914,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/hero-bg.webp",
+      "output": "images/content/hero-bg.dada331625c4.webp",
+      "operation": "copy",
+      "before": 1203498,
+      "after": 1203498,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/orders-1.webp",
+      "output": "images/content/orders-1.5f4683a10a9b.webp",
+      "operation": "copy",
+      "before": 314556,
+      "after": 314556,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/orders-2.webp",
+      "output": "images/content/orders-2.74dcb0f17967.webp",
+      "operation": "copy",
+      "before": 152500,
+      "after": 152500,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/orders-3.webp",
+      "output": "images/content/orders-3.ac35d12a63bd.webp",
+      "operation": "copy",
+      "before": 257586,
+      "after": 257586,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/orders-4.webp",
+      "output": "images/content/orders-4.4708a948909c.webp",
+      "operation": "copy",
+      "before": 340720,
+      "after": 340720,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/project-1.webp",
+      "output": "images/content/project-1.c365f0598aab.webp",
+      "operation": "copy",
+      "before": 886218,
+      "after": 886218,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/project-2.webp",
+      "output": "images/content/project-2.89db6e60d6c0.webp",
+      "operation": "copy",
+      "before": 310224,
+      "after": 310224,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/sketch-1.webp",
+      "output": "images/content/sketch-1.6946af3218ea.webp",
+      "operation": "copy",
+      "before": 341040,
+      "after": 341040,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/sketch-2.webp",
+      "output": "images/content/sketch-2.9364f70097de.webp",
+      "operation": "copy",
+      "before": 912528,
+      "after": 912528,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/sketch-3.webp",
+      "output": "images/content/sketch-3.d4d0500fc1d5.webp",
+      "operation": "copy",
+      "before": 347854,
+      "after": 347854,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/sketch-4.webp",
+      "output": "images/content/sketch-4.795991223391.webp",
+      "operation": "copy",
+      "before": 963118,
+      "after": 963118,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/typography-1.webp",
+      "output": "images/content/typography-1.053ee81ba20e.webp",
+      "operation": "copy",
+      "before": 640574,
+      "after": 640574,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/typography-2.webp",
+      "output": "images/content/typography-2.5eac51d65183.webp",
+      "operation": "copy",
+      "before": 1378816,
+      "after": 1378816,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/typography-3.webp",
+      "output": "images/content/typography-3.454b60f68b5d.webp",
+      "operation": "copy",
+      "before": 103796,
+      "after": 103796,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/content/typography-4.webp",
+      "output": "images/content/typography-4.6e75e3ad6d60.webp",
+      "operation": "copy",
+      "before": 34336,
+      "after": 34336,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/ui/favicons/favicon.ico",
+      "output": "images/ui/favicons/favicon.eedfbe00fde5.ico",
+      "operation": "copy",
+      "before": 3482,
+      "after": 3482,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/ui/favicons/favicon.webp",
+      "output": "images/ui/favicons/favicon.b6164d75a3f0.webp",
+      "operation": "copy",
+      "before": 472,
+      "after": 472,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "images/ui/logo.webp",
+      "output": "images/ui/logo.d0f6d6398e9e.webp",
+      "operation": "copy",
+      "before": 13834,
+      "after": 13834,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/georgia.woff2",
+      "output": "fonts/georgia.a88e31de61d6.woff2",
+      "operation": "copy",
+      "before": 102672,
+      "after": 102672,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/OFL.txt",
+      "output": "fonts/OFL.14c21a0a1218.txt",
+      "operation": "copy",
+      "before": 4389,
+      "after": 4389,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/orelega-one-cyrillic-ext.woff2",
+      "output": "fonts/orelega-one-cyrillic-ext.fef96a044949.woff2",
+      "operation": "copy",
+      "before": 10044,
+      "after": 10044,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/orelega-one-cyrillic.woff2",
+      "output": "fonts/orelega-one-cyrillic.db7695000f96.woff2",
+      "operation": "copy",
+      "before": 13220,
+      "after": 13220,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/orelega-one-latin-ext.woff2",
+      "output": "fonts/orelega-one-latin-ext.eb16dd2e70d2.woff2",
+      "operation": "copy",
+      "before": 17720,
+      "after": 17720,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/orelega-one-latin.woff2",
+      "output": "fonts/orelega-one-latin.0ac548da9d18.woff2",
+      "operation": "copy",
+      "before": 24052,
+      "after": 24052,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "fonts/orelega-one.woff2",
+      "output": "fonts/orelega-one.9dc572b2ca3e.woff2",
+      "operation": "copy",
+      "before": 45104,
+      "after": 45104,
+      "saved": 0,
+      "percent": 0
+    },
+    {
+      "file": "js/carousel.js",
+      "output": "js/carousel.e898c15a85aa.js",
+      "operation": "terser",
+      "before": 2718,
+      "after": 1649,
+      "saved": 1069,
+      "percent": 39.33
+    },
+    {
+      "file": "js/config.js",
+      "output": "js/config.a36fe04c1c51.js",
+      "operation": "terser",
+      "before": 59,
+      "after": 50,
+      "saved": 9,
+      "percent": 15.25
+    },
+    {
+      "file": "js/form.js",
+      "output": "js/form.19eb11b4e072.js",
+      "operation": "terser",
+      "before": 1767,
+      "after": 1393,
+      "saved": 374,
+      "percent": 21.17
+    },
+    {
+      "file": "js/menu.js",
+      "output": "js/menu.5218b56b9e84.js",
+      "operation": "terser",
+      "before": 754,
+      "after": 598,
+      "saved": 156,
+      "percent": 20.69
+    },
+    {
+      "file": "js/vendor/gsap.min.js",
+      "output": "js/vendor/gsap.min.20c88decd630.js",
+      "operation": "terser",
+      "before": 71520,
+      "after": 69067,
+      "saved": 2453,
+      "percent": 3.43
+    },
+    {
+      "file": "css/reset.css",
+      "output": "css/reset.8455bc5ad823.css",
+      "operation": "clean-css",
+      "before": 421,
+      "after": 258,
+      "saved": 163,
+      "percent": 38.72
+    },
+    {
+      "file": "css/styles.css",
+      "output": "css/styles.d1b6f73af303.css",
+      "operation": "clean-css",
+      "before": 13171,
+      "after": 9892,
+      "saved": 3279,
+      "percent": 24.9
+    },
+    {
+      "file": "index.html",
+      "output": "index.html",
+      "operation": "html-minifier-terser",
+      "before": 13466,
+      "after": 12333,
+      "saved": 1133,
+      "percent": 8.41
+    }
+  ],
+  "missing": []
+}

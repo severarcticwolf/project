@@ -1,0 +1,7 @@
+node_modules/
+.dist-tmp/
+.dist-prev/
+.env
+.env.*
+!.env.example
+npm-debug.log*
